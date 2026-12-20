@@ -1,6 +1,6 @@
 # k-container-dockerfile
 
-K0968 · 构建指令解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0968 · 构建指令解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Dockerfile 构建指令解析器，识别 FROM/RUN/COPY/ENV/WORKDIR/CMD 指令，强制首个非注释指令必须为 FROM 且拒绝未知指令与空参数。
 
@@ -11,7 +11,7 @@ Dockerfile 构建指令解析器，识别 FROM/RUN/COPY/ENV/WORKDIR/CMD 指令�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import container_dockerfile;`：
 
 ```sh
-k add kense-labs/k-container-dockerfile --version "^0.1.0"
+k add kense-labs/k-container-dockerfile --version "^0.1.1"
 k lock
 k audit
 ```
