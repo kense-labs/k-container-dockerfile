@@ -1,0 +1,8 @@
+{
+  "scope": "Dockerfile 构建指令解析器，识别 FROM/RUN/COPY/ENV/WORKDIR/CMD 指令，强制首个非注释指令必须为 FROM 且拒绝未知指令与空参数。",
+  "domain": "阶段是否已开启 × 8 类指令行（合法/未知/空参/注释/缺 FROM）共 24 组解析验证。",
+  "mutant": [
+    "    if kind != 1 && !st.has_from {",
+    "    if kind == 99 && !st.has_from {"
+  ]
+}
