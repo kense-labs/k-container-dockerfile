@@ -1,6 +1,6 @@
 package {
     name = "container_dockerfile"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0968 K 构建指令解析 (开发与运维 / 容器与镜像)"

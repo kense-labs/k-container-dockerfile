@@ -1,4 +1,4 @@
-namespace core;
+namespace container_dockerfile_core;
 
 import std;
 

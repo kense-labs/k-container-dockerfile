@@ -1,7 +1,7 @@
 namespace container_dockerfile;
 
 import std;
-import .internal.core;
+import .internal.container_dockerfile_core;
 
 struct StageState {
     has_from: bool = false,
@@ -34,7 +34,7 @@ fn parse_instruction(st: StageState&, line: const u8[:]) -> ParseResult {
         sp += 1;
     }
     let op = trimmed[0..sp];
-    let kind = core::classify_opcode(op);
+    let kind = container_dockerfile_core::classify_opcode(op);
     if kind < 0 {
         return ParseResult { ok: false, rc: 1, .. };
     }
