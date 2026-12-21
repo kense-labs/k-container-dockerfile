@@ -16,7 +16,7 @@ struct ParseResult {
     creates_layer: bool = false,
 }
 
-fn dockerfile_diagnostic(rc: i64) -> const u8[:] {
+inline fn dockerfile_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown_dockerfile_instruction"; }
     if rc == 2 { return "missing_instruction_argument"; }
@@ -24,7 +24,7 @@ fn dockerfile_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn parse_instruction(st: StageState&, line: const u8[:]) -> ParseResult {
+inline fn parse_instruction(st: StageState&, line: const u8[:]) -> ParseResult {
     let trimmed = trim(line);
     if trimmed.len == 0 || trimmed[0] == 35 {
         return ParseResult { ok: true, rc: 0, opcode: 0, creates_layer: false };
